@@ -227,6 +227,7 @@ export const softwarePortfolioProjects = [
     slug: "synapse",
     cover: "12-synapse-final-v2.png",
     description: "Seven screens explore SYNAPSE's adaptive workspace, focus tools, creative synthesis, deep work, and presentation mode.",
+    hasPromotionalVideo: true,
     images: [
       "01-adaptive-dashboard-v2.png",
       "02-neural-focus-v2.png",
