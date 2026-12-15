@@ -575,6 +575,11 @@ export const portfolioProjects = [
         "title": "Street-Level Approach"
       },
       {
+        "type": "video",
+        "src": "/portfolio-projects/nirala-tower-an-urban-landmark/Nirala%20Tower%20-%20Extended%20Camera%20Sequence.mp4",
+        "title": "Extended Camera Sequence"
+      },
+      {
         "type": "image",
         "src": "/portfolio-projects/nirala-tower-an-urban-landmark/Nirala%20Tower%20-%20Render%2005.png",
         "title": "Render 05"
