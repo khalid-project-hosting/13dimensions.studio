@@ -7,6 +7,11 @@ export const portfolioProjects = [
     "cover": "/portfolio-covers/01-tidal-edge.png",
     "media": [
       {
+        "type": "video",
+        "src": "/portfolio-projects/tidal-edge/Tidal%20Edge%20-%20Coastal%20Environment%20Walkthrough.mp4",
+        "title": "Coastal Environment Walkthrough"
+      },
+      {
         "type": "image",
         "src": "/portfolio-projects/tidal-edge/Tidal%20Edge%20-%20Render%2002.png",
         "title": "Render 02"
