@@ -108,10 +108,10 @@ export const websiteContent = {
     heading: "Have a Project in Mind?",
     introduction: "Tell us what you’re looking to create. Share a few details and we’ll be in touch about the next step.",
     email: "13dimensions.studio@gmail.com",
-    projectTypes: ["3D & Visualization", "Software Development", "Multiple Services", "Other"],
-    helper: "Fields marked as required must be completed.",
+    disciplines: ["3D & Visualization", "Software Development", "Multidisciplinary"],
+    helper: "Required fields must be completed. Add a Google Drive, Figma, or Dropbox link if you have a brief.",
     success: "Thank you. Your inquiry has been sent.",
-    error: "We couldn’t send your inquiry. Please try again or email us at 13dimensions.studio@gmail.com.",
+    error: "Please try again, or email the Studio directly.",
   },
   footer: {
     socialLabels: ["LinkedIn", "Instagram", "Facebook", "Behance", "GitHub"],

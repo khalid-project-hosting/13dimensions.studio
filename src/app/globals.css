@@ -366,8 +366,28 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .contact-form textarea { resize: vertical; }
 .optional-label { color: var(--quiet); font-weight: 400; }
 .form-hint { margin: -4px 0 15px; color: var(--quiet); font-size: 10px; }
+.form-honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .form-submit { min-width: 180px; border: 0; cursor: pointer; }
+.form-submit:disabled { opacity: .65; cursor: wait; }
+.form-submit:disabled:hover { transform: none; background: var(--red); }
 .form-status { min-height: 18px; margin: 12px 0 0; color: #9cbda7; font-size: 10px; }
+.form-status.is-error { color: #ff8d9b; }
+.contact-feedback { position: fixed; inset: 0; width: min(540px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); margin: auto; padding: 0; overflow: auto; border: 1px solid var(--line-bright); color: var(--text); background: transparent; }
+.contact-feedback[open] { animation: contact-feedback-in .28s cubic-bezier(.2,.75,.25,1) both; }
+.contact-feedback::backdrop { background: rgba(5,5,7,.76); backdrop-filter: blur(8px); animation: contact-feedback-backdrop-in .24s ease both; }
+.contact-feedback-card { position: relative; min-height: 300px; padding: clamp(30px,6vw,48px); overflow: hidden; background: radial-gradient(ellipse at 100% 0%,rgba(161,15,36,.2),transparent 46%),linear-gradient(150deg,#19191c,#111113 70%); }
+.contact-feedback-close { position: absolute; top: 17px; right: 17px; width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: #d7d7dc; background: rgba(255,255,255,.03); font-size: 23px; line-height: 1; cursor: pointer; }
+.contact-feedback-close:hover { border-color: var(--line-bright); color: white; background: rgba(255,255,255,.08); }
+.contact-feedback-icon { width: 54px; height: 54px; display: grid; place-items: center; margin-bottom: 25px; border: 1px solid; border-radius: 50%; font-size: 25px; font-weight: 500; }
+.contact-feedback-icon.is-success { color: #acd4b8; border-color: rgba(156,189,167,.4); background: rgba(100,151,116,.12); }
+.contact-feedback-icon.is-error { color: #ff8797; border-color: rgba(219,38,63,.48); background: rgba(139,0,0,.2); }
+.contact-feedback-card .group-kicker { color: var(--muted); }
+.contact-feedback-card h3 { max-width: 390px; margin: 12px 0 10px; color: #f4f4f6; font: 500 clamp(23px,5vw,31px)/1.25 Orbitron,sans-serif; letter-spacing: -.035em; }
+.contact-feedback-card > p { max-width: 390px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.contact-feedback-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 26px; }
+.contact-feedback-actions .button { min-height: 44px; }
+@keyframes contact-feedback-in { from { opacity: 0; transform: translateY(12px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes contact-feedback-backdrop-in { from { opacity: 0; } to { opacity: 1; } }
 .contact-aside { position: relative; min-height: 420px; padding: 35px; overflow: hidden; background: radial-gradient(ellipse at 100% 0%,rgba(161,15,36,.22),transparent 48%),linear-gradient(150deg,#1b171a,#131315 65%); border: 1px solid rgba(219,38,63,.2); }
 .contact-aside-top { display: flex; align-items: center; gap: 12px; }
 .contact-orbit { width: 9px; height: 9px; border: 1px solid var(--red-bright); border-radius: 50%; box-shadow: 0 0 13px var(--red-bright); }
