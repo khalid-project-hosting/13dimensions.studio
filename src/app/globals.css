@@ -261,8 +261,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .project-launch > span:first-child { min-width: 0; }
 .project-category { margin: 0 0 5px; color: #85858d; font-size: 8px; }
 .project-title { display: block; font-size: 13px; font-weight: 600; line-height: 1.45; }
-.project-open { width: 30px; height: 30px; display: grid; place-items: center; flex: 0 0 auto; border: 1px solid var(--line); border-radius: 50%; color: var(--muted); font-size: 8px; letter-spacing: .04em; }
-.project-launch:hover .project-open { color: #fff; border-color: rgba(219,38,63,.7); background: rgba(139,0,0,.24); }
+.project-open { flex: 0 0 auto; color: var(--muted); font-size: 13px; line-height: 1; transition: color .2s,transform .2s; }
+.project-launch:hover .project-open { color: #fff; transform: translate(2px,-2px); }
 .project-launch:hover .project-title { color: #fff; }
 .project-card:focus-within .project-art { border-color: rgba(219,38,63,.55); }
 .software-portfolio-empty { position: relative; min-height: 190px; display: grid; grid-template-columns: 90px minmax(0,1fr) auto; align-items: center; gap: 25px; padding: 30px clamp(22px,4vw,48px); overflow: hidden; border: 1px solid var(--line); background: radial-gradient(ellipse at 0% 50%,rgba(161,15,36,.13),transparent 38%),linear-gradient(120deg,#171719,#111113 68%,#151417); }
@@ -309,10 +309,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .project-dialog-asset { padding-left: 22px; border-left: 1px solid var(--line); }
 .project-dialog-asset h3 { margin: 8px 0 0; color: #f0f0f3; font: 500 15px/1.5 Orbitron,sans-serif; }
 .project-dialog-hint { display: block; margin-top: 8px; color: var(--quiet); font-size: 10px; line-height: 1.6; }
-.project-live-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 14px; padding: 9px 12px; border: 1px solid rgba(219,38,63,.5); color: #f3edf0; background: rgba(139,0,0,.2); font-size: 10px; font-weight: 700; letter-spacing: .06em; text-decoration: none; text-transform: uppercase; transition: border-color .2s,background .2s; }
-.project-live-link:hover { border-color: var(--red-bright); background: rgba(139,0,0,.4); }
-.project-live-link-card { display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex: 0 0 auto; padding: 8px 9px; border: 1px solid rgba(219,38,63,.38); color: #e8e4e8; background: rgba(139,0,0,.12); font-size: 8px; font-weight: 700; line-height: 1.2; letter-spacing: .035em; text-decoration: none; text-transform: uppercase; white-space: nowrap; transition: border-color .2s,background .2s,color .2s; }
-.project-live-link-card:hover { border-color: var(--red-bright); color: #fff; background: rgba(139,0,0,.32); }
+.project-live-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 14px; padding: 5px 0; color: #c8c5cc; font-size: 10px; font-weight: 700; letter-spacing: .04em; text-decoration: none; text-transform: uppercase; transition: color .2s; }
+.project-live-link:hover { color: #fff; }
+.project-live-link-card { display: inline-flex; align-items: center; gap: 5px; flex: 0 0 auto; padding: 6px 0 6px 8px; color: #aaa6af; font-size: 8px; font-weight: 700; line-height: 1.2; letter-spacing: .025em; text-decoration: none; text-transform: uppercase; white-space: nowrap; transition: color .2s; }
+.project-live-link-card:hover { color: #fff; }
 .play-store-icon { width: 15px; height: 15px; flex: 0 0 auto; }
 .portfolio-endnote { display: flex; align-items: center; gap: 18px; margin-top: 53px; color: var(--muted); font-size: 11px; }
 .endnote-line { width: 42px; height: 1px; background: var(--red-bright); }
@@ -476,7 +476,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .digital-art { aspect-ratio: 1.55/1; }
   .project-title { font-size: 11px; }
   .project-category { font-size: 7px; }
-  .project-open { width: 25px; height: 25px; }
   .portfolio-endnote { flex-wrap: wrap; gap: 12px; }
   .portfolio-endnote .button { width: 100%; margin: 7px 0 0; }
   .credibility-strip { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; padding: 20px 14px; }

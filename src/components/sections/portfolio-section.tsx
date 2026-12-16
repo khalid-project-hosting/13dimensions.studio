@@ -22,6 +22,7 @@ type PortfolioProject = {
   cover: string;
   media: readonly PortfolioMedia[];
   liveUrl?: string;
+  playStorePackage?: string;
 };
 const visualProjects = portfolioProjects as readonly PortfolioProject[];
 const softwareProjects = softwarePortfolioProjects as readonly PortfolioProject[];
@@ -43,10 +44,14 @@ function ProjectMedia({ media, label, sizes, poster }: { media: PortfolioMedia; 
 }
 
 function ProjectLiveLink({ project, className }: { project: PortfolioProject; className: string }) {
-  if (!project.liveUrl) return null;
-  const isPlayStoreApp = project.liveUrl.includes("play.google.com/store/apps");
+  const playStoreUrl = project.playStorePackage
+    ? `https://play.google.com/store/apps/details?id=${encodeURIComponent(project.playStorePackage)}`
+    : undefined;
+  const href = playStoreUrl ?? project.liveUrl;
+  if (!href) return null;
+  const isPlayStoreApp = Boolean(project.playStorePackage);
 
-  return <a className={className} href={project.liveUrl} target="_blank" rel="noopener noreferrer" aria-label={isPlayStoreApp ? `Get ${project.title} on Google Play` : `View ${project.title} live`}>
+  return <a className={className} href={href} target="_blank" rel="noopener noreferrer" aria-label={isPlayStoreApp ? `Get ${project.title} on Google Play` : `View ${project.title} live`}>
     {isPlayStoreApp ? <><svg className="play-store-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.2 2.1c-.2.3-.3.7-.3 1.2v17.4c0 .5.1.9.3 1.2l9.4-9.9L3.2 2.1Z"/><path fill="#00F076" d="m4.1 1.4 10.1 9.2 3.2-3.4L5.1 1.3c-.4-.2-.7-.2-1 0Z"/><path fill="#FFCE00" d="m14.2 13.4-10.1 9.2c.3.2.7.2 1 0l12.3-5.9-3.2-3.3Z"/><path fill="#FF3A44" d="m19.2 8.4-3.6 3.8 3.6 3.8 2.2-1.1c1.1-.6 1.1-1.6 0-2.2l-2.2-1.1 2.2-1.1c1.1-.6 1.1-1.6 0-2.1l-2.2-1Z"/><path fill="#FF3A44" d="m17.4 7.2-3.2 3.4 2.9 2.8 3.2-3.3-2.9-2.9Z"/><path fill="#FFCE00" d="m14.2 13.4 3.2 3.3 2.9-2.9-3.2-3.3-2.9 2.9Z"/></svg><span>Get on Google Play</span></> : <>View live project <span aria-hidden="true">↗</span></>}
   </a>;
 }
@@ -77,10 +82,10 @@ function ProjectCard({ project, index, onOpen, eagerCover = false }: { project: 
       <span className="project-cover-cta" aria-hidden="true">VIEW PROJECT &gt;</span>
     </button>
     <div className="project-meta">
-      <div className={`project-meta-actions${project.liveUrl ? " has-live-link" : ""}`}>
+      <div className={`project-meta-actions${project.liveUrl || project.playStorePackage ? " has-live-link" : ""}`}>
         <button className="project-launch" type="button" onClick={() => onOpen(project)}>
         <span><span className="project-category">{project.category}</span><span className="project-title">{project.title}</span></span>
-        <span className="project-open" aria-hidden="true">&gt;</span>
+        <span className="project-open" aria-hidden="true">↗</span>
         </button>
         <ProjectLiveLink project={project} className="project-live-link-card" />
       </div>

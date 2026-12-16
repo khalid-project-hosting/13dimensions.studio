@@ -11,6 +11,7 @@ type SoftwarePortfolioProject = {
   cover: string;
   media: readonly SoftwarePortfolioMedia[];
   liveUrl?: string;
+  playStorePackage?: string;
 };
 
 function formatAssetTitle(filename: string) {
@@ -66,6 +67,7 @@ function softwareProject({
   images,
   hasPromotionalVideo = false,
   liveUrl,
+  playStorePackage,
 }: {
   title: string;
   slug: string;
@@ -74,6 +76,7 @@ function softwareProject({
   images: readonly string[];
   hasPromotionalVideo?: boolean;
   liveUrl?: string;
+  playStorePackage?: string;
 }): SoftwarePortfolioProject {
   return {
     title,
@@ -81,6 +84,7 @@ function softwareProject({
     description,
     cover: `/portfolio-covers/software/${cover}`,
     liveUrl,
+    playStorePackage,
     media: [
       ...(hasPromotionalVideo ? [promotionalVideo(slug)] : []),
       ...projectImages(slug, images),
@@ -94,6 +98,7 @@ export const softwarePortfolioProjects = [
     slug: "lunaris",
     cover: "01-lunaris.png",
     description: "Eight interface screens present Lunaris as an astronomy-focused product experience.",
+    playStorePackage: "com.xiiidimensions.lunaris",
     hasPromotionalVideo: true,
     images: [
       "screenshot-01.png",
@@ -111,6 +116,7 @@ export const softwarePortfolioProjects = [
     slug: "pro-document-scanner",
     cover: "02-pro-document-scanner.png",
     description: "A document capture and PDF workflow with page management, OCR, merging, compression, and additional tools.",
+    playStorePackage: "com.xiiidimensions.prodocumentscanner",
     hasPromotionalVideo: true,
     images: [
       "v3-01-scan-and-manage.jpg",
@@ -128,7 +134,7 @@ export const softwarePortfolioProjects = [
     slug: "slither-saga",
     cover: "03-slither-saga.png",
     description: "Six game screens cover the Slither Saga experience, from its hero screen and quests to controls and completion.",
-    liveUrl: "https://play.google.com/store/apps/details?id=com.xiiidimensions.slither_saga",
+    playStorePackage: "com.xiiidimensions.slither_saga",
     hasPromotionalVideo: true,
     images: [
       "screenshot-01-hero-v4-branded.png",
@@ -144,7 +150,7 @@ export const softwarePortfolioProjects = [
     slug: "tic-tac-toe",
     cover: "04-tic-tac-toe.png",
     description: "A six-screen Tic Tac Toe game flow with player setup, CPU play, scoring, replay, and finish screens.",
-    liveUrl: "http://play.google.com/store/apps/details?id=com.xiiidimensions.tictactoe",
+    playStorePackage: "com.xiiidimensions.tictactoe",
     hasPromotionalVideo: true,
     images: [
       "screenshot-01-hero-v4-branded.png",
@@ -160,6 +166,7 @@ export const softwarePortfolioProjects = [
     slug: "momentum",
     cover: "05-momentum.png",
     description: "Five product screens show Momentum's dashboard, task creation, details, search, and dark mode.",
+    playStorePackage: "com.xiiidimensions.momentum",
     hasPromotionalVideo: true,
     images: [
       "momentum-create-v4.png",
@@ -174,6 +181,7 @@ export const softwarePortfolioProjects = [
     slug: "ledgerly",
     cover: "06-ledgerly.png",
     description: "Six finance dashboard screens show Ledgerly's analytics, transaction entry, search, reporting, and controls.",
+    playStorePackage: "com.xiiidimensions.ledgerly",
     hasPromotionalVideo: true,
     images: [
       "ledgerly-analytics-v4.png",
@@ -189,7 +197,7 @@ export const softwarePortfolioProjects = [
     slug: "all-in-one-video-downloader",
     cover: "07-all-in-one-video-downloader.png",
     description: "Six interface screens present the All-In-One Video Downloader product and its download workflow.",
-    liveUrl: "https://play.google.com/store/apps/details?id=com.xiiidimensions.aiovd",
+    playStorePackage: "com.xiiidimensions.aiovd",
     images: [
       "screenshot-01-v1-branded.png",
       "screenshot-02-v1-branded.png",
@@ -204,6 +212,7 @@ export const softwarePortfolioProjects = [
     slug: "verdantix",
     cover: "08-verdantix.png",
     description: "Seven monitoring screens cover valve status, temperature and pressure trends, pH, threshold settings, and critical actions.",
+    playStorePackage: "com.xiiidimensions.verdantix",
     images: [
       "01-dashboard-overview-v2.png",
       "02-valve-status-v2.png",
