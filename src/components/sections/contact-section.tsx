@@ -97,7 +97,9 @@ export function ContactSection() {
             <h3>13 Dimensions<br />Studio</h3>
             <p>{websiteContent.contact.introduction}</p>
             <div className="contact-detail"><span>Email</span><a href={`mailto:${websiteContent.contact.email}`}>{websiteContent.contact.email}</a></div>
-            <div className="contact-social-labels">{websiteContent.footer.socialLabels.join(" · ")}</div>
+            <nav className="contact-social-links" aria-label="Social profiles">
+              {websiteContent.footer.socialLinks.map((profile) => <a key={profile.label} href={profile.href} target="_blank" rel="noopener noreferrer" aria-label={`${websiteContent.brand.name} on ${profile.label} (opens in a new tab)`}>{profile.label}</a>)}
+            </nav>
             <span className="contact-index">Contact details</span>
           </aside>
         </div>

@@ -16,7 +16,9 @@ export function SiteFooter() {
       </div>
       <div className="footer-bottom">
         <span>{websiteContent.footer.copyright}</span>
-        <span className="footer-socials">{websiteContent.footer.socialLabels.join(" · ")}</span>
+        <nav className="footer-socials" aria-label="Social profiles">
+          {websiteContent.footer.socialLinks.map((profile) => <a key={profile.label} href={profile.href} target="_blank" rel="noopener noreferrer" aria-label={`${websiteContent.brand.name} on ${profile.label} (opens in a new tab)`}>{profile.label}</a>)}
+        </nav>
       </div>
       <a className="footer-email" href={`mailto:${websiteContent.contact.email}`}>{websiteContent.contact.email}</a>
     </footer>

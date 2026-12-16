@@ -86,7 +86,13 @@ export const websiteContent = {
     error: "Please try again, or email the Studio directly.",
   },
   footer: {
-    socialLabels: ["LinkedIn", "Instagram", "Facebook", "Behance", "GitHub"],
+    socialLinks: [
+      { label: "LinkedIn", href: "https://www.linkedin.com/company/13dimensions.studio" },
+      { label: "Instagram", href: "https://www.instagram.com/13dimensions.studio/" },
+      { label: "Facebook", href: "https://www.facebook.com/13dimensions.studio/" },
+      { label: "Behance", href: "https://www.behance.net/13dimensionsstudio" },
+      { label: "GitHub", href: "https://github.com/13dimensionsstudio" },
+    ],
     copyright: "© 2026 13 Dimensions Studio. All Rights Reserved.",
   },
 } as const;
