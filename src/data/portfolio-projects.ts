@@ -516,11 +516,6 @@ export const portfolioProjects = [
     "cover": "/portfolio-covers/12-city-living.png",
     "media": [
       {
-        "type": "video",
-        "src": "/portfolio-projects/city-living-high-rise-and-residential-scenes/City%20Living%20-%20Rainy%20Street%20Camera%20Pass.mp4",
-        "title": "Rainy Street Camera Pass"
-      },
-      {
         "type": "image",
         "src": "/portfolio-projects/city-living-high-rise-and-residential-scenes/City%20Living%20-%20Render%2002.png",
         "title": "Render 02"
