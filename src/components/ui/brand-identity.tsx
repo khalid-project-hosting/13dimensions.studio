@@ -3,13 +3,11 @@ import { websiteContent } from "@/data/website-content";
 
 export function BrandIdentity({ footer = false, glowing = false }: { footer?: boolean; glowing?: boolean }) {
   return (
-    <Image
-      className={`brand-logo-wordmark${footer ? " is-footer" : ""}${glowing ? " is-glowing" : ""}`}
-      src="/images/unofficial-logo-wordmark.webp"
-      alt={websiteContent.brand.name}
-      width={1200}
-      height={652}
-      priority={!footer}
-    />
+    <>
+      <span className="brand-mark" aria-hidden="true">
+        <Image className={`brand-logo${glowing ? " is-glowing" : ""}`} src="/images/unofficial-logo.jpg" alt="" fill sizes="48px" />
+      </span>
+      <span className={`brand-placeholder${footer ? " footer-brand-name" : ""}`}>{websiteContent.brand.name}</span>
+    </>
   );
 }
