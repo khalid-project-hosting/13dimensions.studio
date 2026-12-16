@@ -30,9 +30,9 @@ function assetTitle(project: PortfolioProject, media: PortfolioMedia, index: num
   return media.title;
 }
 
-function ProjectMedia({ media, label, sizes }: { media: PortfolioMedia; label: string; sizes: string }) {
+function ProjectMedia({ media, label, sizes, poster }: { media: PortfolioMedia; label: string; sizes: string; poster: string }) {
   if (media.type === "video") {
-    return <video key={media.src} className="portfolio-video" controls playsInline preload="metadata" aria-label={label}>
+    return <video key={media.src} className="portfolio-video" controls playsInline preload="metadata" poster={poster} aria-label={label}>
       <source src={media.src} type="video/mp4" />
       Your browser does not support embedded video.
     </video>;
@@ -59,10 +59,10 @@ function WireframeArtwork({ media, title, visible, onToggle, atelier }: {
   </div>;
 }
 
-function ProjectCard({ project, index, onOpen }: { project: PortfolioProject; index: string; onOpen: (project: PortfolioProject) => void }) {
+function ProjectCard({ project, index, onOpen, eagerCover = false }: { project: PortfolioProject; index: string; onOpen: (project: PortfolioProject) => void; eagerCover?: boolean }) {
   return <article className="project-card">
     <button className="project-art project-art-image project-cover-open" type="button" onClick={() => onOpen(project)} aria-label={`Open ${project.title}`}>
-      <Image src={project.cover} alt={`${project.title} project cover`} fill sizes="(max-width: 640px) 90vw, (max-width: 900px) 44vw, 30vw" />
+      <Image src={project.cover} alt={`${project.title} project cover`} fill loading={eagerCover ? "eager" : "lazy"} fetchPriority={eagerCover ? "low" : "auto"} sizes="(max-width: 640px) 90vw, (max-width: 900px) 44vw, 30vw" />
       <span className="art-index">{index}</span>
       <span className="project-cover-cta" aria-hidden="true">VIEW PROJECT &gt;</span>
     </button>
@@ -120,7 +120,7 @@ export function PortfolioSection() {
           <p>{websiteContent.portfolio.visual.introduction}</p>
         </div>
         <div className="project-grid project-grid-visual">
-          {visualProjects.map((project, index) => <ProjectCard key={project.title} project={project} index={String(index + 1).padStart(2, "0")} onOpen={openProject} />)}
+          {visualProjects.map((project, index) => <ProjectCard key={project.title} project={project} index={String(index + 1).padStart(2, "0")} onOpen={openProject} eagerCover={index < 3} />)}
         </div>
       </div>
       <div className="portfolio-group portfolio-group-digital section-anchor" id="portfolio-digital">
@@ -129,7 +129,7 @@ export function PortfolioSection() {
           <p>{websiteContent.portfolio.digital.introduction}</p>
         </div>
         <div className="project-grid project-grid-digital">
-          {softwareProjects.map((project, index) => <ProjectCard key={project.title} project={project} index={String(index + 1).padStart(2, "0")} onOpen={openProject} />)}
+          {softwareProjects.map((project, index) => <ProjectCard key={project.title} project={project} index={String(index + 1).padStart(2, "0")} onOpen={openProject} eagerCover={index < 2} />)}
         </div>
       </div>
       <div className="portfolio-endnote"><span className="endnote-line" /><span>{websiteContent.portfolio.note}</span><a className="button button-outline" href="#contact">{websiteContent.portfolio.action} <span aria-hidden="true">&gt;</span></a></div>
@@ -146,7 +146,7 @@ export function PortfolioSection() {
           <div className={`project-dialog-frame${activeMedia?.type === "video" ? " is-video" : ""}`}>
             {activeMedia?.wireframeSrc
               ? <WireframeArtwork media={activeMedia} title={activeMedia.title} visible={wireframeVisible} atelier={activeProject.title === "The Lamborghini Atelier"} onToggle={() => setWireframeVisible((visible) => !visible)} />
-              : activeMedia ? <ProjectMedia media={activeMedia} label={`${activeProject.title}: ${assetTitle(activeProject, activeMedia, activeMediaIndex)}`} sizes="(max-width: 760px) 82vw, 70vw" /> : <Image className="project-dialog-cover" src={activeProject.cover} alt={`${activeProject.title} project cover`} fill sizes="(max-width: 760px) 82vw, 70vw" />}
+              : activeMedia ? <ProjectMedia media={activeMedia} label={`${activeProject.title}: ${assetTitle(activeProject, activeMedia, activeMediaIndex)}`} poster={activeProject.cover} sizes="(max-width: 760px) 82vw, 70vw" /> : <Image className="project-dialog-cover" src={activeProject.cover} alt={`${activeProject.title} project cover`} fill sizes="(max-width: 760px) 82vw, 70vw" />}
             {activeMedia && <span className="project-dialog-count" aria-live="polite">{String(activeMediaIndex + 1).padStart(2, "0")} / {String(activeProject.media.length).padStart(2, "0")}</span>}
           </div>
           <button className="project-dialog-arrow" type="button" onClick={() => moveMedia(1)} disabled={activeProject.media.length < 2} aria-label="View next asset">{">"}</button>

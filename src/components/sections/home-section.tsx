@@ -6,7 +6,7 @@ export function HomeSection() {
   return (
     <section className="hero section-anchor" id="home" aria-labelledby="hero-title">
       <div className="hero-media" aria-hidden="true">
-        <Image className="hero-image" src={websiteContent.showreel.poster} alt="" fill priority sizes="100vw" />
+        <Image className="hero-image" src={websiteContent.showreel.poster} alt="" fill preload sizes="100vw" />
         <video className="hero-video" autoPlay muted loop playsInline preload="auto" poster={websiteContent.showreel.poster}>
           <source src={websiteContent.showreel.backgroundVideo} type="video/mp4" />
         </video>

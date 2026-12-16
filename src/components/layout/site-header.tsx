@@ -76,7 +76,9 @@ export function SiteHeader() {
       <nav ref={drawer} id="site-drawer" className={`site-drawer${open ? " is-open" : ""}`} aria-label="Primary navigation" aria-hidden={!open}>
         <div className="drawer-topline">
           <span className="eyebrow">Navigation</span>
-          <button className="drawer-close" type="button" onClick={closeMenu} aria-label="Close navigation">×</button>
+          <button className="drawer-close" type="button" onClick={closeMenu} aria-label="Close navigation">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+          </button>
         </div>
         <ul className="drawer-links">
           {primaryNavigation.map((item) => item.label === "Portfolio" ? (

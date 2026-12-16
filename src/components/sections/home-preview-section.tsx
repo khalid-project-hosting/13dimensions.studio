@@ -38,7 +38,7 @@ export function HomePreviewSection() {
           <article className="preview-project preview-project-atelier">
             <span className="preview-category preview-category-atelier">3D &amp; Visualization</span>
             <a className="preview-project-cover" href="#portfolio-visual" aria-label={`View ${atelier.title} in the 3D portfolio`}>
-              <Image src={atelier.cover} alt={`${atelier.title} cover`} fill sizes="(max-width: 700px) 90vw, 46vw" />
+              <Image src={atelier.cover} alt={`${atelier.title} cover`} fill loading="eager" fetchPriority="low" sizes="(max-width: 700px) 90vw, 46vw" />
             </a>
             <div className="preview-project-copy">
               <span className="preview-project-kicker">Selected 3D Project</span>
@@ -63,7 +63,7 @@ export function HomePreviewSection() {
               <p>A curated anime and comic wallpaper app for discovering and personalizing character art for home and lock screens.</p>
             </div>
             <a className="preview-project-cover" href="#portfolio-digital" aria-label={`View ${lunaris.title} in the software development portfolio`}>
-              <Image src={lunaris.cover} alt={`${lunaris.title} cover`} fill sizes="(max-width: 700px) 90vw, 46vw" />
+              <Image src={lunaris.cover} alt={`${lunaris.title} cover`} fill loading="eager" fetchPriority="low" sizes="(max-width: 700px) 90vw, 46vw" />
             </a>
             <span className="preview-category preview-category-lunaris">Software Development</span>
           </article>

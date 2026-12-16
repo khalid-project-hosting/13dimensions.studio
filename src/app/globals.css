@@ -64,7 +64,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .site-drawer.is-open { transform: translateX(0); visibility: visible; }
 .drawer-topline { display: flex; align-items: center; justify-content: space-between; padding-bottom: 30px; border-bottom: 1px solid var(--line); }
 .drawer-topline .eyebrow { color: var(--muted); }
-.drawer-close { width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; color: white; background: transparent; font-size: 25px; cursor: pointer; }
+.drawer-close { width: 40px; height: 40px; display: grid; place-items: center; padding: 0; border: 1px solid var(--line); border-radius: 50%; color: white; background: transparent; cursor: pointer; }
+.drawer-close svg { display: block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 .drawer-links, .drawer-submenu { margin: 0; padding: 0; list-style: none; }
 .drawer-links { padding-top: 22px; }
 .drawer-link { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 15px 0; color: #ececf0; border: 0; background: none; text-align: left; font-size: 21px; font-weight: 600; cursor: pointer; }
