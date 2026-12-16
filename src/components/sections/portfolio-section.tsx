@@ -84,8 +84,7 @@ function ProjectCard({ project, index, onOpen, eagerCover = false }: { project: 
     <div className="project-meta">
       <div className={`project-meta-actions${project.liveUrl || project.playStorePackage ? " has-live-link" : ""}`}>
         <button className="project-launch" type="button" onClick={() => onOpen(project)}>
-        <span><span className="project-category">{project.category}</span><span className="project-title">{project.title}</span></span>
-        <span className="project-open" aria-hidden="true">↗</span>
+        <span className="project-launch-content"><span className="project-category">{project.category}</span><span className="project-name-row"><span className="project-title">{project.title}</span><span className="project-open" aria-hidden="true">→</span></span></span>
         </button>
         <ProjectLiveLink project={project} className="project-live-link-card" />
       </div>

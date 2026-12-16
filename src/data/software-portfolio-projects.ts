@@ -212,7 +212,6 @@ export const softwarePortfolioProjects = [
     slug: "verdantix",
     cover: "08-verdantix.png",
     description: "Seven monitoring screens cover valve status, temperature and pressure trends, pH, threshold settings, and critical actions.",
-    playStorePackage: "com.xiiidimensions.verdantix",
     images: [
       "01-dashboard-overview-v2.png",
       "02-valve-status-v2.png",
