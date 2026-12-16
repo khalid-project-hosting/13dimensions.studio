@@ -69,39 +69,11 @@ export const websiteContent = {
     action: "Discuss a Similar Project",
   },
   about: {
-    heading: "A Studio Built Across Disciplines",
-    introduction: "13 Dimensions Studio brings established 3D & Visualization expertise together with modern Software Development. A focused core team leads each project and brings in specialists when additional expertise is needed.",
-    leadership: [
-      {
-        name: "Founder",
-        role: "Founder · Studio Direction & Software Development",
-        description: "Leads the Studio’s direction, software work, and project delivery, coordinating specialist collaborators when a project calls for additional expertise.",
-        marker: "F",
-      },
-      {
-        name: "Co-Founder",
-        role: "Co-Founder · 3D & Visualization",
-        description: "Leads the Studio’s 3D work, bringing more than 30 years of professional experience in the field.",
-        marker: "C",
-      },
-    ],
-    experience: {
-      statement: "30+ years of professional 3D experience",
-      attribution: "Co-Founder",
-    },
-    selectedExperience: {
-      heading: "Experience Across Major Projects",
-      introduction: "The Studio’s portfolio includes work and professional experience across architectural, infrastructure, and industrial visualization.",
-      attribution: "Historical project work reflects the experience and contributions of the team members involved.",
-    },
-    clientsHeading: "Selected Clients & Project Experience",
-    clients: [
-      { name: "The Aga Khan University", image: "/images/clients/agakhan.png" },
-      { name: "Al Ghafoor Group", image: "/images/clients/alghafoor.png" },
-      { name: "Falaknaz Group", image: "/images/clients/falaknaz.png" },
-      { name: "GFS", image: "/images/clients/gfs.png" },
-      { name: "Saima", image: "/images/clients/saima.png" },
-      { name: "Star", image: "/images/clients/star.png" },
+    credibilityStats: [
+      { value: "30+", label: "Years Combined Experience" },
+      { value: "50+", label: "Visual Projects Produced" },
+      { value: "15+", label: "Large-Scale Developments" },
+      { value: "3", label: "Countries" },
     ],
   },
   contact: {

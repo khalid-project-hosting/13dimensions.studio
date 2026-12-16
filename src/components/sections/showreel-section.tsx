@@ -8,7 +8,7 @@ export function ShowreelSection() {
           <h2>{websiteContent.showreel.heading}</h2>
           <p className="legacy-showreel-description">{websiteContent.showreel.description}</p>
           <div className="showreel-video-window">
-            <video className="showreel-video" autoPlay muted controls playsInline preload="auto" poster={websiteContent.showreel.poster} aria-label={websiteContent.showreel.heading}>
+            <video className="showreel-video" controls playsInline preload="metadata" poster={websiteContent.showreel.poster} aria-label={websiteContent.showreel.heading}>
               <source src={websiteContent.showreel.finalVideo} type="video/mp4" />
               Your browser does not support embedded video.
             </video>
