@@ -72,7 +72,7 @@ export const websiteContent = {
     credibilityStats: [
       { value: "30+", label: "Years Combined Experience" },
       { value: "50+", label: "Visual Projects Produced" },
-      { value: "15+", label: "Large-Scale Developments" },
+      { value: "2024", label: "Founded" },
       { value: "3", label: "Countries" },
     ],
   },

@@ -15,11 +15,11 @@ export default function HomePage() {
       <SiteHeader />
       <main id="main-content">
         <HomeSection />
+        <AboutSection />
         <HomePreviewSection />
         <ShowreelSection />
         <ServicesSection />
         <PortfolioSection />
-        <AboutSection />
         <ContactSection />
       </main>
       <SiteFooter />
