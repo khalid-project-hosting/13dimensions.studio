@@ -10,6 +10,7 @@ type SoftwarePortfolioProject = {
   description: string;
   cover: string;
   media: readonly SoftwarePortfolioMedia[];
+  liveUrl?: string;
 };
 
 function formatAssetTitle(filename: string) {
@@ -64,6 +65,7 @@ function softwareProject({
   description,
   images,
   hasPromotionalVideo = false,
+  liveUrl,
 }: {
   title: string;
   slug: string;
@@ -71,12 +73,14 @@ function softwareProject({
   description: string;
   images: readonly string[];
   hasPromotionalVideo?: boolean;
+  liveUrl?: string;
 }): SoftwarePortfolioProject {
   return {
     title,
     category: "Software Development",
     description,
     cover: `/portfolio-covers/software/${cover}`,
+    liveUrl,
     media: [
       ...(hasPromotionalVideo ? [promotionalVideo(slug)] : []),
       ...projectImages(slug, images),
@@ -124,6 +128,7 @@ export const softwarePortfolioProjects = [
     slug: "slither-saga",
     cover: "03-slither-saga.png",
     description: "Six game screens cover the Slither Saga experience, from its hero screen and quests to controls and completion.",
+    liveUrl: "https://play.google.com/store/apps/details?id=com.xiiidimensions.slither_saga",
     hasPromotionalVideo: true,
     images: [
       "screenshot-01-hero-v4-branded.png",
@@ -139,6 +144,7 @@ export const softwarePortfolioProjects = [
     slug: "tic-tac-toe",
     cover: "04-tic-tac-toe.png",
     description: "A six-screen Tic Tac Toe game flow with player setup, CPU play, scoring, replay, and finish screens.",
+    liveUrl: "http://play.google.com/store/apps/details?id=com.xiiidimensions.tictactoe",
     hasPromotionalVideo: true,
     images: [
       "screenshot-01-hero-v4-branded.png",
@@ -183,6 +189,7 @@ export const softwarePortfolioProjects = [
     slug: "all-in-one-video-downloader",
     cover: "07-all-in-one-video-downloader.png",
     description: "Six interface screens present the All-In-One Video Downloader product and its download workflow.",
+    liveUrl: "https://play.google.com/store/apps/details?id=com.xiiidimensions.aiovd",
     images: [
       "screenshot-01-v1-branded.png",
       "screenshot-02-v1-branded.png",
@@ -212,6 +219,7 @@ export const softwarePortfolioProjects = [
     slug: "cybershield",
     cover: "11-cybershield-final-v2.png",
     description: "Seven cybersecurity interface screens cover the command center, attack simulation, active defenses, explain mode, and cryptography tools.",
+    liveUrl: "https://cybershield-8ssd.onrender.com/",
     images: [
       "01-command-center-v2.png",
       "02-attack-simulation-v2.png",
@@ -227,6 +235,7 @@ export const softwarePortfolioProjects = [
     slug: "synapse",
     cover: "12-synapse-final-v2.png",
     description: "Seven screens explore SYNAPSE's adaptive workspace, focus tools, creative synthesis, deep work, and presentation mode.",
+    liveUrl: "https://synapse-7kd5.onrender.com/",
     hasPromotionalVideo: true,
     images: [
       "01-adaptive-dashboard-v2.png",
@@ -243,6 +252,7 @@ export const softwarePortfolioProjects = [
     slug: "cryptovault",
     cover: "13-cryptovault.png",
     description: "Seven cryptography screens cover AES and hybrid encryption, SHA-256 digests, signature verification, visualization, and algorithm exploration.",
+    liveUrl: "https://cryptovault-uf3x.onrender.com/",
     hasPromotionalVideo: true,
     images: [
       "01-cryptography-dashboard-v2.png",
@@ -259,6 +269,7 @@ export const softwarePortfolioProjects = [
     slug: "narrativeiq",
     cover: "14-narrativeiq-final-v2.png",
     description: "Seven intelligence screens cover topic briefs, narrative comparison, entity influence, event monitoring, knowledge graphs, replay, and reports.",
+    liveUrl: "https://narrativeiq-u8t7.onrender.com/",
     hasPromotionalVideo: true,
     images: [
       "01-topic-iq-brief-v2.png",

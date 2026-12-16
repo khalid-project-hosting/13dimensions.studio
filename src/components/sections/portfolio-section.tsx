@@ -21,6 +21,7 @@ type PortfolioProject = {
   description: string;
   cover: string;
   media: readonly PortfolioMedia[];
+  liveUrl?: string;
 };
 const visualProjects = portfolioProjects as readonly PortfolioProject[];
 const softwareProjects = softwarePortfolioProjects as readonly PortfolioProject[];
@@ -153,7 +154,7 @@ export function PortfolioSection() {
         </div>
         <div className="project-dialog-description">
           <div><span className="group-kicker">Project overview</span><p>{activeProject.description}</p></div>
-          <div className="project-dialog-asset"><span className="group-kicker">{activeMedia?.type === "video" ? "NOW VIEWING - VIDEO" : activeMedia ? "NOW VIEWING - IMAGE" : "PROJECT COVER"}</span><h3>{activeMedia ? assetTitle(activeProject, activeMedia, activeMediaIndex) : activeProject.title}</h3><span className="project-dialog-hint">{activeProject.media.length > 1 ? "Use the arrows or Left/Right keys to browse this project." : activeMedia ? "Selected project asset." : "Project assets will be added here."}</span></div>
+          <div className="project-dialog-asset"><span className="group-kicker">{activeMedia?.type === "video" ? "NOW VIEWING - VIDEO" : activeMedia ? "NOW VIEWING - IMAGE" : "PROJECT COVER"}</span><h3>{activeMedia ? assetTitle(activeProject, activeMedia, activeMediaIndex) : activeProject.title}</h3><span className="project-dialog-hint">{activeProject.media.length > 1 ? "Use the arrows or Left/Right keys to browse this project." : activeMedia ? "Selected project asset." : "Project assets will be added here."}</span>{activeProject.liveUrl && <a className="project-live-link" href={activeProject.liveUrl} target="_blank" rel="noopener noreferrer">View live project <span aria-hidden="true">↗</span></a>}</div>
         </div>
       </div>}
     </dialog>
