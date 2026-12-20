@@ -17,7 +17,7 @@ export const websiteContent = {
     heading: "Showreel",
     description: "A glimpse into our visual production capabilities in 3D animation, modeling, and visualization.",
     caption: "This showreel highlights selected work created through our 3D visualization and animation services.",
-    backgroundVideo: "/media/showreel-background.mp4",
+    backgroundVideo: "/media/hero-loop.mp4",
     finalVideo: "/media/showreel-final.mp4",
     poster: "/media/showreel-poster.webp",
     imageAlt: "Aerial view of a 3D-rendered urban environment",
