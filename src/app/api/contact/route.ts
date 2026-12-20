@@ -143,8 +143,7 @@ export async function POST(request: Request) {
   try {
     const resend = new Resend(process.env.RESEND_API_KEY);
     const result = await resend.emails.send({
-      // Switch to '13 Dimensions Studio <noreply@13dimensions.studio>' once the custom domain DNS is verified.
-      from: "13 Dimensions Studio <onboarding@resend.dev>",
+      from: "13 Dimensions Studio <website@13dimensions.studio>",
       to: ["13dimensions.studio@gmail.com"],
       replyTo: email,
       subject: `New Inquiry: ${name}${discipline ? ` (${discipline})` : ""}`,
