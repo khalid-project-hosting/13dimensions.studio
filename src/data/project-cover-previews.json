@@ -1,0 +1,152 @@
+{
+  "/portfolio-covers/01-tidal-edge.png": {
+    "small": "/optimized-covers/01-tidal-edge-640.webp",
+    "large": "/optimized-covers/01-tidal-edge-1280.webp",
+    "preview": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADQAwCdASoYAA4APt1apkyopSOiMAgBEBuJZQAAUqmEfEUEoGjOmAAA/vM0JMOZ4ahy91jvoH0QeqqsrK9X8liS0NUI18KYW5+7albOgUnwJ0NbS7Jwu+MLedRT4Ps5gSb47G+9d6Xgv3WMTw0pr6eLHhAUbErKT2oRawG5cKF1UAAA"
+  },
+  "/portfolio-covers/02-seven-wonders-enclave.png": {
+    "small": "/optimized-covers/02-seven-wonders-enclave-640.webp",
+    "large": "/optimized-covers/02-seven-wonders-enclave-1280.webp",
+    "preview": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBACdASoYAA4APt1apkyopSOiMAgBEBuJYwDG9Yx2xo6kGLvQXyQOHJf3gAD+8zQjars4xO/1oWDyfJrb3MUPudnVivyOy9zUOW3mYOe1M/csA6dj/sXn1+APXL4FR+Dtvzm5je8fjM19er4vf34z0svh7tfQ3cA/7d+xw/GHI9NZc67lqJ2JDJVAAA=="
+  },
+  "/portfolio-covers/03-skyline-in-soft-light.png": {
+    "small": "/optimized-covers/03-skyline-in-soft-light-640.webp",
+    "large": "/optimized-covers/03-skyline-in-soft-light-1280.webp",
+    "preview": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwAwCdASoYAA4APt1cp0yopSOiMAgBEBuJYwAAUqlP0CIIyJszx6owAP7zNCTDmeqDxGPdLb2hQBgEW2HqYYlo8vJOjT1QALMkXfA0LFfbRyiYKp0z/VYjayfIfJVf/fvZA6xpif7QUx/r7tlQfmAMvwzRFYhVpB6/aq5hK20SeaH1rvJggAAA"
+  },
+  "/portfolio-covers/04-warmth-framed.png": {
+    "small": "/optimized-covers/04-warmth-framed-640.webp",
+    "large": "/optimized-covers/04-warmth-framed-1280.webp",
+    "preview": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoYAA4APt1apkyopSOiMAgBEBuJZwDE2B6SIylcNgQ/Y1b9YAAA/vM0JMOZ6nj04LBO/WjXznURPhS8Dekl0OasFdSqcpIMIFCOGoJmi9zVe1lLy1P8bsrh/D/xy8WVRqhhZom5vztVVAjKbpQoAAAA"
+  },
+  "/portfolio-covers/05-the-atrium-in-motion.png": {
+    "small": "/optimized-covers/05-the-atrium-in-motion-640.webp",
+    "large": "/optimized-covers/05-the-atrium-in-motion-1280.webp",
+    "preview": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoYAA4APt1apkyopSOiMAgBEBuJYwAD5MnTRFInlxl5jZQueqAA/vM0Izd8DMJD+Oi/LhzI5/rUHSb0sKb8nkvIY2f/1uxMUFwykmJ4aeCUloFnIx5FDQXnxalZhjdEDY6C2cOjbdOv3x+BFypCa66L0tCa66YKX0iGI/8QAAA="
+  },
+  "/portfolio-covers/06-blue-hydrogen.png": {
+    "small": "/optimized-covers/06-blue-hydrogen-640.webp",
+    "large": "/optimized-covers/06-blue-hydrogen-1280.webp",
+    "preview": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQAwCdASoYAA4APt1ap0yopSOiMAgBEBuJZQAAUwypPQkdlVUOFAAA/vM0JMOZ6oVRg07L3c/abJVTppuhjnIN/rtvREz3d4S01K2ML8o8X4cS9A4MjSY1RCaYQb/11PdpxS1RQ0a5T4APwWva5VzsW3GrKgRgHE/mTJiACePwsamCe0UalAYAAAA="
+  },
+  "/portfolio-covers/07-jf-17-thunder.png": {
+    "small": "/optimized-covers/07-jf-17-thunder-640.webp",
+    "large": "/optimized-covers/07-jf-17-thunder-1280.webp",
+    "preview": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBACdASoYAA4APt1cp00opSOiMAgBEBuJZwAAUWVbn6bagtQoWJ6rAAD+8zQkw5nqfoP43sm+v1mCFePd19cmtxOP/vO7xIIYUruKcqNINHrpdmU8IbNfdjqjnp1JIIypc0c7IFtqOM/5oPPmP7fxoONl947RkVWky2wCbMQgCMGohO+oAAAA"
+  },
+  "/portfolio-covers/08-the-garden-between-towers.png": {
+    "small": "/optimized-covers/08-the-garden-between-towers-640.webp",
+    "large": "/optimized-covers/08-the-garden-between-towers-1280.webp",
+    "preview": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoYAA4APt1cpkyopSOiMAgBEBuJYwAAUwzdRfpEPhvlYJPcAAD+8zQkw5nqhVGDdK0HLoJ5p5OcQgTM4G0OmkRRQwiEbvuLxoCFgS9MPGm7nsYCDIhr7FlI3c5PsQeSDetF6hVb5aojkrn8wRZefz2vC/lQVG9+SIMLf9SKsd6gVDGkT8x7K3z5A8AAAA=="
+  },
+  "/portfolio-covers/09-cadenza-after-dark.png": {
+    "small": "/optimized-covers/09-cadenza-after-dark-640.webp",
+    "large": "/optimized-covers/09-cadenza-after-dark-1280.webp",
+    "preview": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwAwCdASoYAA4APt1cp00opSOiMAgBEBuJZQAAUwyrYlpVsa0AwUgAAP7zNCTDmeqFatKpkPOO2JRKaridWiog6Ss4dqmRqgrNXaez4vIAoSHWXBc0Ea4M3ZM/xP8VZ5i9/L22bW9k3/udkW1UGMs6p4IE9JhiqMCu5ruTQAA="
+  },
+  "/portfolio-covers/10-three-icons-one-horizon.png": {
+    "small": "/optimized-covers/10-three-icons-one-horizon-640.webp",
+    "large": "/optimized-covers/10-three-icons-one-horizon-1280.webp",
+    "preview": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoYAA4APt1cp0yopSOiMAgBEBuJZQAD5encZF0h8FfXXHNNNCE4AP7zNCNquzjO2/1vAkovk9wWBWDm4bpWHUjdFUrzks4ozMv/+ubkkEIdAtJbzl6FmfQ9BDLZd7ADl1pi12kKnY3IN9tGeXmJfsMaP/2bQTLlMZ81SytIFEDSBO1l51MXSeB6QPRFk1e+VmQgAA=="
+  },
+  "/portfolio-covers/11-veneno-a-study-in-motion.png": {
+    "small": "/optimized-covers/11-veneno-a-study-in-motion-640.webp",
+    "large": "/optimized-covers/11-veneno-a-study-in-motion-1280.webp",
+    "preview": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoYAA4APt1cp0yopSOiMAgBEBuJYwAD5PnT8+IaXaE9p5sllT0oAAD+8zQjP7v4tEiUsyT6fbZwTilHvSOk0dOrBgGDZzqP6GW7p78OyYR8W/xnnBact435F2K9XioTnfr4h6ktAR9iKQPr/WmrO6iTs0oCODNRRzoOY3Dj/xQFBe1otxO5TPgAAAA="
+  },
+  "/portfolio-covers/12-city-living.png": {
+    "small": "/optimized-covers/12-city-living-640.webp",
+    "large": "/optimized-covers/12-city-living-1280.webp",
+    "preview": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACQBACdASoYAA4APt1cpkyopSOiMAgBEBuJZQDImYwwyrIYf+Jy27fP6+F+QAAA/vM0I067l29Avm4LbJjipOClIJcUDHTmj+h0vgLQscr9aYhDZJ0C4RKYxlWBgbz4z51NEBssfuJzxTAdS7gDWf7nuH+LhYlvEEn4Xz1Ev1AwssOyNbJAAA=="
+  },
+  "/portfolio-covers/13-nirala-tower.png": {
+    "small": "/optimized-covers/13-nirala-tower-640.webp",
+    "large": "/optimized-covers/13-nirala-tower-1280.webp",
+    "preview": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwAwCdASoYAA4APt1ep00opSOiMAgBEBuJZQAAUrpHiw+bab4BznkAAP7zNCTDmeqDxGPfHMy7CbjqSuB5xU56DZG1gKoECI/H94kayYccbvCpUxDwP6yppoh7MbAFjgy89sgGus0tPHrMSCSbzKh/hPq7w/FEvTBL1ouebGovJzntUUvajYIAAAA="
+  },
+  "/portfolio-covers/14-greywater-patrol.png": {
+    "small": "/optimized-covers/14-greywater-patrol-640.webp",
+    "large": "/optimized-covers/14-greywater-patrol-1280.webp",
+    "preview": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwAwCdASoYAA4APt1cp0yopSOiMAgBEBuJZwAAUqtTSXSH8ykur1agAP7zNCTDmep9hoktiTH1YuRIogXOpD/rAC24oqGpBiWxR8qa/rikKfmnbvGsNpA0rl/Joe+A94mRT872GzzhkdZqnVrZ9jnYyZ1LB8lW7iywhejyiAA="
+  },
+  "/portfolio-covers/15-a-ritual-in-the-rain.png": {
+    "small": "/optimized-covers/15-a-ritual-in-the-rain-640.webp",
+    "large": "/optimized-covers/15-a-ritual-in-the-rain-1280.webp",
+    "preview": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBACdASoYAA4APt1cqE0opSQiMAgBEBuJZQC+SB4WZfWgHX9n7l0ZgAD+8zQkw5nht68UdtP17ylR9wCeEmeuBiKdvf5raBjRbLZSeZpnSFDijt+/5fLBRTyr5fikhQt2fu/69SccG4BsI8+e1U1X+fb+UMqoPH2CLxi4Dh2D4mjmfdn34AAA"
+  },
+  "/portfolio-covers/16-alto-everyday-elevated.png": {
+    "small": "/optimized-covers/16-alto-everyday-elevated-640.webp",
+    "large": "/optimized-covers/16-alto-everyday-elevated-1280.webp",
+    "preview": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwAwCdASoYAA4APt1cp0yopSOiMAgBEBuJZQAAUqvUKnImMgQPt3wAAP7zNCTDmep9honEN10Ri1ZrgzMncNQiONkIJ8wleQde830Cbf11GPt2kHPdUYCOVlyP8hgS9K3/jF/SatzlSw89zswsNrO4b7xzOdlfK4GL57UcGNCToV8AUQLjgAAA"
+  },
+  "/portfolio-covers/17-steel-line-by-line.png": {
+    "small": "/optimized-covers/17-steel-line-by-line-640.webp",
+    "large": "/optimized-covers/17-steel-line-by-line-1280.webp",
+    "preview": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADQAwCdASoYAA4APt1cp0yopSOiMAgBEBuJZwAAUVmGLLt6Ijiy94AA/vM0JMOZ6oVKOn43yfqPjnHjzQ9pKCjBAipHXGvBXn+NdmDLqMk72ytAZ3m5jDNKcRk1KEYGylDBhKGLAire0VAj23wI49flKb/4nA8wa6o7L9laB72MSQAA"
+  },
+  "/portfolio-covers/18-the-lamborghini-atelier.png": {
+    "small": "/optimized-covers/18-the-lamborghini-atelier-640.webp",
+    "large": "/optimized-covers/18-the-lamborghini-atelier-1280.webp",
+    "preview": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoYAA4APt1apkyopSOiMAgBEBuJZQAAUVmV+YuTpjsOqIE/QAD+8zQkw5nqhUo5sz6Hu+rWTr0hoINa0ZVipGTl6vIaxrJg26SV4vfJgx3vuQtv2cPq9gTvUvK5LfdpvDiGI60eiKvUP4GgXtNfACN60QAAAA=="
+  },
+  "/portfolio-covers/software/01-lunaris.png": {
+    "small": "/optimized-covers/software/01-lunaris-640.webp",
+    "large": "/optimized-covers/software/01-lunaris-1280.webp",
+    "preview": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABQAgCdASoYAA4AAwBSJYwC7AD0qIVSYyTRysAA/vlM4oBwfULCUIUVxTEu4uzNBhyPsPqmGKz6walVsQd0fazHOc5MTjxxnxCvffsR1BIhuS/8TOZcl18KGhIAkWttdjG9vXYk+PifN7wgCih9iHrLiFqAAA=="
+  },
+  "/portfolio-covers/software/02-pro-document-scanner.png": {
+    "small": "/optimized-covers/software/02-pro-document-scanner-640.webp",
+    "large": "/optimized-covers/software/02-pro-document-scanner-1280.webp",
+    "preview": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADQAwCdASoYAA4ALqVut1ujKKioiICkSyAE6AHrNCmNwB1nc3xQO5AA/vfBhbDq5hv/Wr1hfoDZSzlBR1+/ZbNU5RL/slHJtFfYkJPGcPxU8L3OWDXlH+0qk1f5WtnWG31U+2D73lVre2Vao3w+zyvvuxYH+OSTcq/+nHRZ3tKvazEs5PqHRjemVlkswxEYHnjXgAAA"
+  },
+  "/portfolio-covers/software/03-slither-saga.png": {
+    "small": "/optimized-covers/software/03-slither-saga-640.webp",
+    "large": "/optimized-covers/software/03-slither-saga-1280.webp",
+    "preview": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACQAwCdASoYAA4APt1cpkyopSOiMAgBEBuJZQDCgB5gISVCmBkAAP7xdDO5iEo6Iibwp42xcPxx/zFgiMMCDuMJwQ3crZNSmcelWDQe1xRlqWgar2TwAA=="
+  },
+  "/portfolio-covers/software/04-tic-tac-toe.png": {
+    "small": "/optimized-covers/software/04-tic-tac-toe-640.webp",
+    "large": "/optimized-covers/software/04-tic-tac-toe-1280.webp",
+    "preview": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQAwCdASoYAA4ALqVut1ujKKioiICkSgCdAEO+Qn2jneadIimYAP7ysiVJMdqkkxxq8E3GOQQ+t0H9ZBsqc+Pw8kYaMXM8OjvXsJO2eBaWaP20J6dihwIN7XGXmot7T0D+AAAA"
+  },
+  "/portfolio-covers/software/05-momentum.png": {
+    "small": "/optimized-covers/software/05-momentum-640.webp",
+    "large": "/optimized-covers/software/05-momentum-1280.webp",
+    "preview": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAQBACdASoYAA4ALqVut1ujKKioiICkSgC22f/gYhdCzCmqgsRX2Y7NgAD+9mm6VXMHFdKPGWIDyNKc8t6dFzlS/6g9OZBQv0ABOcF5L5XJBJSEsTUQNSTRtVeca4iA/m2kNGBJH4mgL95RUZ0JsDdfec4A67csqhg/cE1v5/LUUyFh54t9BNrbBz2nebQ6AmX349c46P3BOVm5PLefBehPZ+lAAA=="
+  },
+  "/portfolio-covers/software/06-ledgerly.png": {
+    "small": "/optimized-covers/software/06-ledgerly-640.webp",
+    "large": "/optimized-covers/software/06-ledgerly-1280.webp",
+    "preview": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABwBACdASoYAA4APt1eqU2opSQiMAgBEBuJYgCdAYxixXHOutjlm56aJb5jsAD+8yrbU8vYc63HFPy8cTsgNiKKhnqbd2BLILWOfRz23M6jOx1NzeWHxK27dW+0pHokCUEtX0Zl6vetTcz//SjmKhP9QfOb7yrH//yn8GW8BAQ/ijQGTBiNoOEzObYS5cGNL2JbGpKZACvJh1cb1RTtNAAA"
+  },
+  "/portfolio-covers/software/07-all-in-one-video-downloader.png": {
+    "small": "/optimized-covers/software/07-all-in-one-video-downloader-640.webp",
+    "large": "/optimized-covers/software/07-all-in-one-video-downloader-1280.webp",
+    "preview": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYAA4APt1ap0yopSOiMAgBEBuJYwCdAB6VE9gqBswncAAA/vMrFj26zcRIgNxdMlrUyl+nbxohqSETGBfZ/SIdAb8Bhg6hbl4u0xnTQWVN4jsgAAA="
+  },
+  "/portfolio-covers/software/08-verdantix.png": {
+    "small": "/optimized-covers/software/08-verdantix-640.webp",
+    "large": "/optimized-covers/software/08-verdantix-1280.webp",
+    "preview": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwAwCdASoYAA4ALqVut1ujKKioiICkSgAD49uj4ofSG5m/v0XbnbOAAP73wV5k8VgMBI2mTeDB3n/xfzJH+QSH7+lCnUHATojh7vQmiSUMUwP9JjUCtbAWBjagngafpG/s91CVbfGqUd/fns66t2fQFH34jbNArQT1iHLuYSqncRxBhRuMAAAA"
+  },
+  "/portfolio-covers/software/11-cybershield-final-v2.png": {
+    "small": "/optimized-covers/software/11-cybershield-final-v2-640.webp",
+    "large": "/optimized-covers/software/11-cybershield-final-v2-1280.webp",
+    "preview": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAwCdASoYAA4APt1apkyopSOiMAgBEBuJYwCdAB6VZmqoAP7yvwArRsOnTomOls4rcwV2O4HT8yicXiQEpd4ndIrZLIyixfca9vWSVwAAAA=="
+  },
+  "/portfolio-covers/software/12-synapse-final-v2.png": {
+    "small": "/optimized-covers/software/12-synapse-final-v2-640.webp",
+    "large": "/optimized-covers/software/12-synapse-final-v2-1280.webp",
+    "preview": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoYAA4APt1apkyopSOiMAgBEBuJYwCdMoAEZzBcg0cM+AD+8LUyRFrgHoiGdjCeYlVf0hioh618pkv7wEcb8ZESGWN5+zQTmdBgPxBM6wQ+LxVlsYAAAA=="
+  },
+  "/portfolio-covers/software/13-cryptovault.png": {
+    "small": "/optimized-covers/software/13-cryptovault-640.webp",
+    "large": "/optimized-covers/software/13-cryptovault-1280.webp",
+    "preview": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoYAA4APt1cpkyopSOiMAgBEBuJZwC7AB6P7gPBcInywWAA/vMrFj26lgUiOt7I76SCszJJWWJ0rOq7Q6ubKOGq/4w/A5vQPQAAAA=="
+  },
+  "/portfolio-covers/software/14-narrativeiq-final-v2.png": {
+    "small": "/optimized-covers/software/14-narrativeiq-final-v2-640.webp",
+    "large": "/optimized-covers/software/14-narrativeiq-final-v2-1280.webp",
+    "preview": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAwCdASoYAA4APt1cpkyopSOiMAgBEBuJZQCo9C0HgwGAAP7woEfG1thXcuxhPMSsgrdi7AjZBrt7xSc3i8OLvU0I8JgOZN/oTBLn6jegW40Tt4AAAA=="
+  }
+}

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { portfolioProjects } from "@/data/portfolio-projects";
 import { softwarePortfolioProjects } from "@/data/software-portfolio-projects";
+import projectCoverPreviews from "@/data/project-cover-previews.json";
 import { websiteContent } from "@/data/website-content";
 
 type PortfolioMedia = {
@@ -75,9 +76,15 @@ function WireframeArtwork({ media, title, visible, onToggle, atelier }: {
 }
 
 function ProjectCard({ project, index, onOpen, eagerCover = false }: { project: PortfolioProject; index: string; onOpen: (project: PortfolioProject) => void; eagerCover?: boolean }) {
+  const cover = projectCoverPreviews[project.cover as keyof typeof projectCoverPreviews];
+  const coverSizes = "(max-width: 640px) 90vw, (max-width: 900px) 44vw, 30vw";
+
   return <article className="project-card">
     <button className="project-art project-art-image project-cover-open" type="button" onClick={() => onOpen(project)} aria-label={`Open ${project.title}`}>
-      <Image src={project.cover} alt={`${project.title} project cover`} fill loading={eagerCover ? "eager" : "lazy"} fetchPriority={eagerCover ? "low" : "auto"} sizes="(max-width: 640px) 90vw, (max-width: 900px) 44vw, 30vw" />
+      <picture className="project-cover-picture" style={{ backgroundImage: `url("${cover.preview}")` }}>
+        <source srcSet={`${cover.small} 640w, ${cover.large} 1280w`} sizes={coverSizes} type="image/webp" />
+        <img src={cover.small} alt={`${project.title} project cover`} width={1280} height={720} loading={eagerCover ? "eager" : "lazy"} fetchPriority={eagerCover ? "low" : "auto"} decoding="async" />
+      </picture>
       <span className="art-index">{index}</span>
       <span className="project-cover-cta" aria-hidden="true">VIEW PROJECT &gt;</span>
     </button>
@@ -98,6 +105,7 @@ export function PortfolioSection() {
   const [wireframeVisible, setWireframeVisible] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const activeMedia = activeProject?.media[activeMediaIndex];
+  const activeCover = activeProject ? projectCoverPreviews[activeProject.cover as keyof typeof projectCoverPreviews] : undefined;
 
   useEffect(() => {
     if (activeProject && dialogRef.current && !dialogRef.current.open) dialogRef.current.showModal();
@@ -163,7 +171,7 @@ export function PortfolioSection() {
           <div className={`project-dialog-frame${activeMedia?.type === "video" ? " is-video" : ""}`}>
             {activeMedia?.wireframeSrc
               ? <WireframeArtwork media={activeMedia} title={activeMedia.title} visible={wireframeVisible} atelier={activeProject.title === "The Lamborghini Atelier"} onToggle={() => setWireframeVisible((visible) => !visible)} />
-              : activeMedia ? <ProjectMedia media={activeMedia} label={`${activeProject.title}: ${assetTitle(activeProject, activeMedia, activeMediaIndex)}`} poster={activeProject.cover} sizes="(max-width: 760px) 82vw, 70vw" /> : <Image className="project-dialog-cover" src={activeProject.cover} alt={`${activeProject.title} project cover`} fill sizes="(max-width: 760px) 82vw, 70vw" />}
+              : activeMedia ? <ProjectMedia media={activeMedia} label={`${activeProject.title}: ${assetTitle(activeProject, activeMedia, activeMediaIndex)}`} poster={activeCover?.large ?? activeProject.cover} sizes="(max-width: 760px) 82vw, 70vw" /> : <Image className="project-dialog-cover" src={activeCover?.large ?? activeProject.cover} alt={`${activeProject.title} project cover`} fill sizes="(max-width: 760px) 82vw, 70vw" unoptimized={Boolean(activeCover)} placeholder={activeCover ? "blur" : "empty"} blurDataURL={activeCover?.preview} />}
             {activeMedia && <span className="project-dialog-count" aria-live="polite">{String(activeMediaIndex + 1).padStart(2, "0")} / {String(activeProject.media.length).padStart(2, "0")}</span>}
           </div>
           <button className="project-dialog-arrow" type="button" onClick={() => moveMedia(1)} disabled={activeProject.media.length < 2} aria-label="View next asset">{">"}</button>
